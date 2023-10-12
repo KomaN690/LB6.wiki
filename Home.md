@@ -61,7 +61,7 @@ curl -I -X GET
 }
 ```
 
-The following table describes each item in the response.
+Подписывайтесь на канал
 
 |Response item | Description |
 |----------|------------|
