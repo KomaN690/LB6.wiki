@@ -1,0 +1,1 @@
+The GitHub web service is in demand for hosting IT projects and collaborative development. The developers of the system call it a “social network” for programmers. Here they combine repositories, comment on examples of “other people’s” code and use the platform as a cloud storage with the ability to quickly transfer it to the customer.
